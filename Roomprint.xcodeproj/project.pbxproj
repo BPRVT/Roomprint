@@ -1,0 +1,454 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CA5700000000000000000002 /* RoomprintApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5700000000000000000001 /* RoomprintApp.swift */; };
+		CA5700000000000000000004 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5700000000000000000003 /* ContentView.swift */; };
+		CA5700000000000000000006 /* RoomScan.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5700000000000000000005 /* RoomScan.swift */; };
+		CA5700000000000000000008 /* ScanStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5700000000000000000007 /* ScanStore.swift */; };
+		CA570000000000000000000A /* DeviceCapability.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5700000000000000000009 /* DeviceCapability.swift */; };
+		CA570000000000000000000C /* RoomCaptureController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA570000000000000000000B /* RoomCaptureController.swift */; };
+		CA570000000000000000000E /* RoomCaptureViewRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA570000000000000000000D /* RoomCaptureViewRepresentable.swift */; };
+		CA5700000000000000000010 /* ScanSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA570000000000000000000F /* ScanSessionView.swift */; };
+		CA5700000000000000000012 /* GalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5700000000000000000011 /* GalleryView.swift */; };
+		CA5700000000000000000014 /* ScanCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5700000000000000000013 /* ScanCardView.swift */; };
+		CA5700000000000000000016 /* ScanDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5700000000000000000015 /* ScanDetailView.swift */; };
+		CA5700000000000000000018 /* USDZQuickLookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5700000000000000000017 /* USDZQuickLookView.swift */; };
+		CA570000000000000000001A /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5700000000000000000019 /* Theme.swift */; };
+		CA570000000000000000001C /* ThumbnailLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA570000000000000000001B /* ThumbnailLoader.swift */; };
+		CA570000000000000000001E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CA570000000000000000001D /* Assets.xcassets */; };
+		CA5700000000000000000020 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CA570000000000000000001F /* Preview Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		CA570000000000000000002D /* Roomprint.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Roomprint.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA5700000000000000000001 /* RoomprintApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RoomprintApp.swift"; sourceTree = "<group>"; };
+		CA5700000000000000000003 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView.swift"; sourceTree = "<group>"; };
+		CA5700000000000000000005 /* RoomScan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RoomScan.swift"; sourceTree = "<group>"; };
+		CA5700000000000000000007 /* ScanStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScanStore.swift"; sourceTree = "<group>"; };
+		CA5700000000000000000009 /* DeviceCapability.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DeviceCapability.swift"; sourceTree = "<group>"; };
+		CA570000000000000000000B /* RoomCaptureController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RoomCaptureController.swift"; sourceTree = "<group>"; };
+		CA570000000000000000000D /* RoomCaptureViewRepresentable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RoomCaptureViewRepresentable.swift"; sourceTree = "<group>"; };
+		CA570000000000000000000F /* ScanSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScanSessionView.swift"; sourceTree = "<group>"; };
+		CA5700000000000000000011 /* GalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GalleryView.swift"; sourceTree = "<group>"; };
+		CA5700000000000000000013 /* ScanCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScanCardView.swift"; sourceTree = "<group>"; };
+		CA5700000000000000000015 /* ScanDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ScanDetailView.swift"; sourceTree = "<group>"; };
+		CA5700000000000000000017 /* USDZQuickLookView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "USDZQuickLookView.swift"; sourceTree = "<group>"; };
+		CA5700000000000000000019 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Theme.swift"; sourceTree = "<group>"; };
+		CA570000000000000000001B /* ThumbnailLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ThumbnailLoader.swift"; sourceTree = "<group>"; };
+		CA570000000000000000001D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CA570000000000000000001F /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CA5700000000000000000030 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CA5700000000000000000021 = {
+			isa = PBXGroup;
+			children = (
+				CA5700000000000000000022 /* Roomprint */,
+				CA5700000000000000000023 /* Products */,
+				CA5700000000000000000024 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		CA5700000000000000000023 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CA570000000000000000002D /* Roomprint.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CA5700000000000000000024 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		CA5700000000000000000022 /* Roomprint */ = {
+			isa = PBXGroup;
+			children = (
+				CA5700000000000000000001 /* RoomprintApp.swift */,
+				CA5700000000000000000003 /* ContentView.swift */,
+				CA5700000000000000000026 /* Models */,
+				CA5700000000000000000027 /* Store */,
+				CA5700000000000000000028 /* Capture */,
+				CA5700000000000000000029 /* Gallery */,
+				CA570000000000000000002A /* QuickLook */,
+				CA570000000000000000002B /* Support */,
+				CA570000000000000000001D /* Assets.xcassets */,
+				CA5700000000000000000025 /* Preview Content */,
+			);
+			path = Roomprint;
+			sourceTree = "<group>";
+		};
+		CA5700000000000000000026 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CA5700000000000000000005 /* RoomScan.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CA5700000000000000000027 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				CA5700000000000000000007 /* ScanStore.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		CA5700000000000000000028 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				CA5700000000000000000009 /* DeviceCapability.swift */,
+				CA570000000000000000000B /* RoomCaptureController.swift */,
+				CA570000000000000000000D /* RoomCaptureViewRepresentable.swift */,
+				CA570000000000000000000F /* ScanSessionView.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+		CA5700000000000000000029 /* Gallery */ = {
+			isa = PBXGroup;
+			children = (
+				CA5700000000000000000011 /* GalleryView.swift */,
+				CA5700000000000000000013 /* ScanCardView.swift */,
+				CA5700000000000000000015 /* ScanDetailView.swift */,
+			);
+			path = Gallery;
+			sourceTree = "<group>";
+		};
+		CA570000000000000000002A /* QuickLook */ = {
+			isa = PBXGroup;
+			children = (
+				CA5700000000000000000017 /* USDZQuickLookView.swift */,
+			);
+			path = QuickLook;
+			sourceTree = "<group>";
+		};
+		CA570000000000000000002B /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				CA5700000000000000000019 /* Theme.swift */,
+				CA570000000000000000001B /* ThumbnailLoader.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		CA5700000000000000000025 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				CA570000000000000000001F /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CA570000000000000000002C /* Roomprint */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CA5700000000000000000033 /* Build configuration list for PBXNativeTarget "Roomprint" */;
+			buildPhases = (
+				CA570000000000000000002F /* Sources */,
+				CA5700000000000000000030 /* Frameworks */,
+				CA5700000000000000000031 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Roomprint;
+			productName = Roomprint;
+			productReference = CA570000000000000000002D /* Roomprint.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CA570000000000000000002E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					CA570000000000000000002C = {
+						CreatedOnToolsVersion = 15.2;
+					};
+				};
+			};
+			buildConfigurationList = CA5700000000000000000032 /* Build configuration list for PBXProject "Roomprint" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CA5700000000000000000021;
+			productRefGroup = CA5700000000000000000023 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CA570000000000000000002C /* Roomprint */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CA5700000000000000000031 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA5700000000000000000020 /* Preview Assets.xcassets in Resources */,
+				CA570000000000000000001E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CA570000000000000000002F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA5700000000000000000002 /* RoomprintApp.swift in Sources */,
+				CA5700000000000000000004 /* ContentView.swift in Sources */,
+				CA5700000000000000000006 /* RoomScan.swift in Sources */,
+				CA5700000000000000000008 /* ScanStore.swift in Sources */,
+				CA570000000000000000000A /* DeviceCapability.swift in Sources */,
+				CA570000000000000000000C /* RoomCaptureController.swift in Sources */,
+				CA570000000000000000000E /* RoomCaptureViewRepresentable.swift in Sources */,
+				CA5700000000000000000010 /* ScanSessionView.swift in Sources */,
+				CA5700000000000000000012 /* GalleryView.swift in Sources */,
+				CA5700000000000000000014 /* ScanCardView.swift in Sources */,
+				CA5700000000000000000016 /* ScanDetailView.swift in Sources */,
+				CA5700000000000000000018 /* USDZQuickLookView.swift in Sources */,
+				CA570000000000000000001A /* Theme.swift in Sources */,
+				CA570000000000000000001C /* ThumbnailLoader.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		CA5700000000000000000034 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CA5700000000000000000035 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CA5700000000000000000036 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Roomprint/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Roomprint uses the camera and LiDAR scanner to capture a 3D model of your room.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.Roomprint;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CA5700000000000000000037 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Roomprint/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Roomprint uses the camera and LiDAR scanner to capture a 3D model of your room.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.Roomprint;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CA5700000000000000000032 /* Build configuration list for PBXProject "Roomprint" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CA5700000000000000000034 /* Debug */,
+				CA5700000000000000000035 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CA5700000000000000000033 /* Build configuration list for PBXNativeTarget "Roomprint" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CA5700000000000000000036 /* Debug */,
+				CA5700000000000000000037 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CA570000000000000000002E /* Project object */;
+}
